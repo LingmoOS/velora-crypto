@@ -1,0 +1,14 @@
+Source: dde-crypto
+Section: non-free/libs
+Priority: optional
+Maintainer: guanzi008 <245205080@qq.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://www.deepin.org
+
+Package: dde-crypto
+Architecture: amd64
+Depends: ${misc:Depends}, ${shlibs:Depends}, openssl
+Description: Archiver for keyring/* files
+ DDE crypto provides encrypt or decrypt functions.

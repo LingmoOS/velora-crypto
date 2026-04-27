@@ -1,0 +1,8 @@
+This package is a temporary Debian 13 OBS bootstrap for x86_64.
+
+The original upstream source for dde-crypto was not available through the
+current public package-source paths, so this source package repacks the
+validated runtime library extracted from the working target package.
+
+Once the original source is recovered, replace this bootstrap package with the
+real source-based build.
