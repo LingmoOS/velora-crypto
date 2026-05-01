@@ -1,11 +1,11 @@
-Source: dde-crypto
+Source: velora-crypto
 Section: non-free/libs
 Priority: optional
-Maintainer: guanzi008 <245205080@qq.com>
+Maintainer: Lingmo OS Team <team@lingmo.org>
 Build-Depends: debhelper-compat (= 13)
 Standards-Version: 4.7.0
 Rules-Requires-Root: no
-Homepage: https://www.deepin.org
+Homepage: https://github.com/LingmoOS/velora-crypto
 
 Package: dde-crypto
 Architecture: amd64
