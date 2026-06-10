@@ -1,6 +1,5 @@
-dde-crypto (1.0.4+deb13u1) unstable; urgency=medium
+velora-crypto (2.0.0.lingmo.1) unstable; urgency=medium
 
-  * Repack the validated Debian 13 runtime library into OBS to unblock
-    DDE25 metapackage and image resolution on x86_64.
+  * Rebuild for Lingmo OS.
 
- -- guanzi008 <245205080@qq.com>  Sun, 12 Apr 2026 20:25:00 +0800
+ -- Lingmo OS Team <team@lingmo.org>  Thu, 11 Jun 2026 03:00:00 +0800
