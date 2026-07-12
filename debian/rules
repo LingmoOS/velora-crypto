@@ -6,7 +6,7 @@
 override_dh_auto_build:
 
 override_dh_auto_install:
-	install -d debian/dde-crypto/usr/lib
-	install -m 0644 vendor/amd64/libkeyringcrypto.so.1.1 debian/dde-crypto/usr/lib/libkeyringcrypto.so.1.1
-	ln -sf libkeyringcrypto.so.1.1 debian/dde-crypto/usr/lib/libkeyringcrypto.so.1
-	ln -sf libkeyringcrypto.so.1 debian/dde-crypto/usr/lib/libkeyringcrypto.so
+	install -d debian/lingmo-crypto/usr/lib
+	install -m 0644 vendor/amd64/libkeyringcrypto.so.1.1 debian/lingmo-crypto/usr/lib/libkeyringcrypto.so.1.1
+	ln -sf libkeyringcrypto.so.1.1 debian/lingmo-crypto/usr/lib/libkeyringcrypto.so.1
+	ln -sf libkeyringcrypto.so.1 debian/lingmo-crypto/usr/lib/libkeyringcrypto.so
