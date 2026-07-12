@@ -1,4 +1,4 @@
-velora-crypto (2.0.1.lingmo.1) unstable; urgency=medium
+lingmo-crypto (2.0.1.lingmo.1) unstable; urgency=medium
 
   * Lingmo namespace migration.
 
